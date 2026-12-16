@@ -1,8 +1,8 @@
 # Frederick Abalo
 
-I’m a geospatial engineer. At Zipline, I helped make maps for delivery drones. Turns out they’re terrible at asking for directions.
+I’m a geospatial engineer. I like building things that help people, even when the end user is a drone.
 
-I’m into computer vision and autonomous systems. I like building tools that help people get things done, whether that’s delivering medicine to a clinic or reporting a pothole on the way there.
+At Zipline, I worked on maps for autonomous delivery. I’m especially interested in using computer vision to spot changes in aerial imagery and keep maps up to date.
 
 ## Selected projects
 
