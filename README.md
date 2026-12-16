@@ -6,8 +6,8 @@ I’m building [Geomersive](https://geomersive.org), a platform for managing and
 
 ## Selected projects
 
-- [Spatial validation API](https://github.com/Freddie999/spatial-validation-api) — A Python API that checks GeoJSON before loading it into PostGIS.
-- [Terrain route explorer](https://freddie999.github.io/terrain-route-explorer/) — A side-by-side comparison of elevation and slope along two routes near Boulder, Colorado.
-- [When blood takes a shortcut](https://freddie999.github.io/story-map-project/) — An interactive map comparing estimated blood delivery times by road and drone in Rwanda.
+- [Drone obstacle detection](https://freddie999.github.io/portfolio/reports/drone-obstacles/explore/) — Adjust the model’s confidence threshold on a 3D map to see which obstacles it misses and where it raises false alarms. [Code](https://github.com/Freddie999/drone-obstacle-detection)
+- [Assembly Connect](https://freddie999.github.io/engagement-project/) — Map neighborhood issues in Accra, attach photos, and track updates. [Code](https://github.com/Freddie999/engagement-project)
+- [Rwanda Healthcare Access](https://freddie999.github.io/dashboard-project/) — Estimate how many people face a walk of at least an hour to reach a health centre. [Code](https://github.com/Freddie999/dashboard-project)
 
 [Portfolio](https://freddie999.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/frederick-abalo-782054ba/)
