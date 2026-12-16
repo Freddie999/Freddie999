@@ -1,8 +1,8 @@
 # Frederick Abalo
 
-I’m a geospatial engineer with experience mapping for autonomous drone delivery at Zipline.
+I’m a geospatial engineer from Ghana pursuing a master’s in Urban Spatial Analytics at the University of Pennsylvania. At Zipline, I worked on maps for autonomous drone delivery.
 
-I’m building [Geomersive](https://geomersive.org), a platform for managing and exploring spatial data, while pursuing a master’s in Urban Spatial Analytics at the University of Pennsylvania.
+I’m interested in building mapping systems for autonomous vehicles. In particular, I want to use computer vision to spot new obstacles in aerial imagery and keep those maps up to date.
 
 ## Selected projects
 
